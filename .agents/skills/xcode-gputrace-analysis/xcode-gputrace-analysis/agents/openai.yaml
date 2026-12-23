@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xcode GPU Trace Analysis"
+  short_description: "Inspect and compare gputrace captures in Xcode GPU Debugger"
+  default_prompt: "Use $xcode-gputrace-analysis to compare these gputrace captures in Xcode and save the evidence."
